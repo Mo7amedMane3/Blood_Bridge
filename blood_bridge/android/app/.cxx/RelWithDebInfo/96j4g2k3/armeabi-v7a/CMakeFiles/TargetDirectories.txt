@@ -1,0 +1,2 @@
+D:/prog/blood_bridge/android/app/.cxx/RelWithDebInfo/96j4g2k3/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/prog/blood_bridge/android/app/.cxx/RelWithDebInfo/96j4g2k3/armeabi-v7a/CMakeFiles/rebuild_cache.dir

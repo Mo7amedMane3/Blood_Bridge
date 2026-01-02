@@ -1,0 +1,17 @@
+<svg width="33" height="33" viewBox="0 0 33 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_943_2158)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16.5 25C9.59625 25 4 19.4037 4 12.5C4 5.59625 9.59625 0 16.5 0C23.4037 0 29 5.59625 29 12.5C29 19.4037 23.4037 25 16.5 25ZM15.0287 15.175L11.5725 11.7163L10.25 13.0387L14.1488 16.94C14.3832 17.1743 14.701 17.306 15.0325 17.306C15.364 17.306 15.6818 17.1743 15.9163 16.94L23.3563 9.5025L22.0288 8.175L15.0287 15.175Z" fill="#711414"/>
+</g>
+<defs>
+<filter id="filter0_d_943_2158" x="0" y="0" width="33" height="33" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_943_2158"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_943_2158" result="shape"/>
+</filter>
+</defs>
+</svg>
